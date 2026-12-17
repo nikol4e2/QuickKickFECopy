@@ -54,7 +54,7 @@ const LiveMatchStatistics = () => {
 
 
         const client = new Client({
-            webSocketFactory: () => new SockJS('https://quickickcopy.onrender.com/api'),
+            webSocketFactory: () => new SockJS('https://quickickcopy.onrender.com/ws'),
             reconnectDelay: 3000,
             onConnect: () => {
                 client.subscribe(`/topic/playing-matches/${playingMatchId}`, (message) => {
